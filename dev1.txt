@@ -1,0 +1,1 @@
+//this to understand the commands in the devops and manage in both local repos and remote repos using git 
